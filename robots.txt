@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yeriksinggalen.github.io/inapyra-legal/sitemap.xml
